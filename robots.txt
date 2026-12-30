@@ -1,0 +1,10 @@
+# Endereco de sistema interno: fechado para robos.
+# Googlebot e Bingbot entram so para ler o noindex das paginas.
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+
+# Todos os outros: so a politica de privacidade, que e publica
+User-agent: *
+Allow: /privacidade
+Disallow: /
